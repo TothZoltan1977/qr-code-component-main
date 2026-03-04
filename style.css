@@ -1,0 +1,50 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Outfit", sans-serif;
+  background-color: #d4e1ef;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+#card {
+  height: 520px;
+  width: 330px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  box-shadow: 10px 15px 60px #acacacbe;
+  background-color: white;
+}
+
+img {
+  width: 290px;
+  height: 300px;
+  border-radius: 15px;
+}
+
+h3 {
+  margin: 1.5rem auto 0 auto;
+  font-weight: bold;
+  text-align: center;
+  font-size: 22px;
+  max-width: 280px;
+}
+
+#card p {
+  margin: 1rem auto 0 auto;
+  max-width: 260px;
+  font-size: 15px;
+  text-align: center;
+  color: rgb(155, 155, 155);
+}
